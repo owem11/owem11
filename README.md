@@ -76,8 +76,11 @@
 
 <div align="center">
 
+<div align="center">
+
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
+| **[Interactive 3D Portfolio](https://owem11.github.io)** | Cartridge-based 3D portfolio with an inspectable flippable deck, scroll-driven transitions & live client-side project simulators. | `React 19` `Three.js` `GSAP` `Tailwind` |
 | **[Multimodal Deepfake Detection](https://github.com/owem11/Multimodal-Deepfake-Detection)** | Dual-branch Xception-LSTM & ResNet-18 late-fusion detector catching audio-visual half-fakes (**99.62%** acc, **0.999** AUC). | `PyTorch` `Xception` `LSTM` `ResNet-18` |
 | **[Nirvana Lucid Control](https://github.com/owem11/nirvana-lucid-control)** | Windows 11 app, taskbar flyout & Dynamic Island notch overlay for boAt Nirvana Lucid earbuds over RFCOMM & Fast Pair BLE. | `Python` `PyQt6` `RFCOMM` `BLE` |
 | **[Animerch](https://github.com/owem11/animerch)** | Anime merchandise storefront with Learning-to-Rank product discovery, AI email support pipeline & admin analytics dashboard. | `Next.js` `Node.js` `Supabase` `Tailwind` |
