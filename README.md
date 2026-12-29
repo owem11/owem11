@@ -89,31 +89,13 @@
 </div>
 
 ---
+
 <!-- Pac-Man Contribution Graph -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/owem11/owem11/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/owem11/owem11/output/pacman-contribution-graph.svg" />
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/owem11/owem11/output/pacman-contribution-graph.svg" width="100%" />
 </picture>
-
-### ★ GitHub Stats & Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=owem11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Abhishek's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=owem11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=owem11&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=owem11&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="95%" alt="Contribution Activity Graph" />
-</div>
 
 <br />
 
